@@ -42,7 +42,7 @@ public class BookingController {
 //        return ResponseEntity.ok(created);
         //This is supposed to be what creates a booking. But right now it's just showing all the bookings.
         return ResponseEntity.status(HttpStatus.CREATED).body(created);
-//  does this change anything?
+//  does this change anything? yes!
     }
 
     @DeleteMapping("/{id}")
